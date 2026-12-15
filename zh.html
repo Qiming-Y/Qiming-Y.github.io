@@ -19,8 +19,10 @@
   <meta property="og:image" content="https://qiming-y.github.io/assets/avatar.jpg">
   <meta property="og:image:alt" content="Yang Qiming · 杨启明">
   <meta name="twitter:card" content="summary">
-  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=20261215b">
+  <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
+  <link rel="preload" href="assets/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/song.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css?v=20261215c">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -64,7 +66,7 @@
   <a href="#main-content" class="skip">跳至正文</a>
   <header>
     <div class="wrap bar">
-      <a href="#top" class="brand"><img src="assets/favicon.svg?v=2" width="36" height="36" alt="">Yang Qiming</a>
+      <a href="#top" class="brand"><img src="assets/favicon.svg?v=3" width="36" height="36" alt="">Yang Qiming</a>
       <a class="language" href="index.html" lang="en" hreflang="en"><svg class="icon globe" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg>English</a>
       <nav id="navigation" aria-label="主导航">
         <a href="#about">简介</a>
@@ -79,10 +81,10 @@
 
   <main class="wrap" id="main-content">
     <section id="about" aria-labelledby="name">
+      <img class="harbour" src="assets/harbour.webp" alt="" width="1902" height="827">
       <div class="intro">
         <h1 id="name">杨启明 <span lang="en">Yang Qiming</span></h1>
-        <p class="position">低空技术硕士研究生<span>香港大学</span></p>
-        <p class="bio">主要研究多智能体强化学习在智能交通控制与无人机协同决策中的应用。2026 年毕业于武汉理工大学交通工程专业，获工学学士学位。</p>
+        <p class="bio">杨启明现于香港大学攻读低空技术硕士学位，主要研究多智能体强化学习在智能交通控制与无人机协同决策中的应用。2026 年毕业于武汉理工大学交通工程专业，获工学学士学位。</p>
         <div class="links">
           <a href="mailto:u3678199@connect.hku.hk"><svg class="icon mail" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.6" y="4.5" width="18.8" height="15" rx="2.6"/><path d="m3.5 6 8.5 6.6L20.5 6"/></svg>u3678199@connect.hku.hk</a>
           <a href="https://github.com/Qiming-Y"  target="_blank" rel="noopener"><svg class="icon github" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.27 3.38.97.11-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.46-2.3 1.2-3.12-.12-.29-.51-1.47.12-3.07 0 0 .98-.31 3.2 1.19a11.1 11.1 0 0 1 5.82 0c2.22-1.5 3.2-1.19 3.2-1.19.63 1.6.24 2.78.12 3.07.74.82 1.19 1.85 1.19 3.12 0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.15c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub<svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
@@ -92,23 +94,24 @@
     </section>
 
     <section id="research">
-      <h2 class="section-title">研究方向</h2>
+      <h2 class="section-title">研究方向<span lang="en" aria-hidden="true">Research Interests</span></h2>
       <div class="topics">
         <article>
-          <img src="assets/traffic.svg" alt="" width="660" height="222">
+          <img src="assets/traffic.svg?v=3" alt="" width="72" height="64">
           <h3>智能交通与车路协同</h3>
           <p>面向混合交通流，研究车路协同（V2X）环境下的高速公路合流决策与可变限速控制，采用 SUMO 和 CARLA 仿真评估控制策略与行车安全性。</p>
         </article>
         <article>
-          <img src="assets/flight.svg" alt="" width="660" height="222">
+          <img src="assets/flight.svg?v=3" alt="" width="72" height="64">
           <h3>无人机与边缘计算</h3>
-          <p>研究多无人机协同飞行中的轨迹规划与边缘计算任务卸载，探索飞行路径与计算资源的联合优化。工程实践涵盖无人机设计与组装、航空测绘、农业植保及大疆机场 3 部署。</p>
+          <p>研究多无人机协同飞行中的轨迹规划与边缘计算任务卸载。工程实践涵盖无人机设计与组装、航空测绘、农业植保及大疆机场 3 部署。</p>
         </article>
       </div>
     </section>
 
     <div class="record">
       <nav class="contents" aria-label="学术经历目录">
+        <strong>本页目录</strong>
         <a href="#publications">学术论文</a>
         <a href="#education">教育背景</a>
         <a href="#service">学术服务</a>
@@ -122,10 +125,10 @@
       </nav>
       <div class="sections">
     <section id="publications">
-      <h2 class="section-title">学术论文</h2>
+      <h2 class="section-title">学术论文<span lang="en" aria-hidden="true">Publications</span></h2>
       <div class="papers">
-        <article class="paper" id="safe-driving" data-status="published">
-          <div class="year">已录用</div>
+        <article class="paper" id="safe-driving" data-status="accepted">
+          <div class="year">2026</div>
           <div class="paper-info">
             <h3 lang="en">A Physics-Augmented Heterogeneous Spatiotemporal Graph Reinforcement Learning Framework for Safe Autonomous Driving</h3>
             <p lang="en">Sheng Pan, Nengchao Lyu, Li Song, <strong>Yang Qiming</strong></p>
@@ -215,14 +218,14 @@
     </section>
 
     <section id="education">
-      <h2 class="section-title">教育背景</h2>
+      <h2 class="section-title">教育背景<span lang="en" aria-hidden="true">Education</span></h2>
       <div class="entries studies">
           <div class="entry"><div class="entry-label">2026.09 – 至今</div><div><strong>香港大学</strong><div class="entry-data">低空技术硕士 · 预计 2028 年 1 月毕业</div></div></div>
           <div class="entry"><div class="entry-label">2022.09 – 2026.06</div><div><strong>武汉理工大学</strong><div class="entry-data">交通工程专业 · 工学学士</div></div></div>
       </div>
     </section>
     <section id="service">
-      <h2 class="section-title">学术服务与学会会员</h2>
+      <h2 class="section-title">学术服务与学会会员<span lang="en" aria-hidden="true">Academic Service</span></h2>
       <div class="entries">
           <div class="entry"><div class="entry-label">审稿人</div><div><strong>Scientific Reports (Nature Portfolio)</strong></div></div>
           <div class="entry"><div class="entry-label">会员</div><div><strong>IEEE</strong></div></div>
@@ -233,7 +236,7 @@
       </div>
     </section>
     <section id="conferences">
-      <h2 class="section-title">学术会议</h2>
+      <h2 class="section-title">学术会议<span lang="en" aria-hidden="true">Conferences</span></h2>
       <div class="entries">
           <div class="entry"><div class="entry-label">2026</div><div><strong>AIAT 人工智能与自主式交通国际学术会议</strong><div class="entry-data">武汉 · 论文报告</div></div></div>
           <div class="entry"><div class="entry-label">2025</div><div><strong>WTC 世界交通运输大会</strong><div class="entry-data">苏州 · 墙报演讲</div></div></div>
@@ -241,7 +244,7 @@
       </div>
     </section>
     <section id="patents">
-      <h2 class="section-title">发明专利</h2>
+      <h2 class="section-title">发明专利<span lang="en" aria-hidden="true">Patents</span></h2>
       <div class="entries">
           <div class="entry"><div class="entry-label">已授权</div><div><strong>一种移动式路侧行人交通冲突监测与预警装置及方法</strong><div class="entry-data">CN202410489742.9 · 学生一作</div></div></div>
           <div class="entry"><div class="entry-label">实质审查中</div><div><strong>一种多模态 VR 隧道火灾仿真实验设备协同控制方法</strong><div class="entry-data">CN202511132538.2 · 学生一作</div></div></div>
@@ -249,7 +252,7 @@
       </div>
     </section>
     <section id="software">
-      <h2 class="section-title">软件著作权</h2>
+      <h2 class="section-title">软件著作权<span lang="en" aria-hidden="true">Software</span></h2>
       <div class="entries">
           <div class="entry"><div class="entry-label">2025SR1005643</div><div><strong>龙门式起重机智能控制系统 V1.0</strong></div></div>
           <div class="entry"><div class="entry-label">2025SR1618070</div><div><strong>大型货车转向内轮轨迹动态预警系统 V1.0</strong></div></div>
@@ -263,7 +266,7 @@
       </div>
     </section>
     <section id="awards">
-      <h2 class="section-title">荣誉奖项</h2>
+      <h2 class="section-title">荣誉奖项<span lang="en" aria-hidden="true">Awards</span></h2>
       <div class="entries">
           <div class="entry"><div class="entry-label">国家级</div><div><strong>“CIMC” 中国智能制造挑战赛</strong><div class="entry-data">二等奖 · 第一作者</div></div></div>
           <div class="entry"><div class="entry-label">国家级</div><div><strong>“互联网+” 大学生创新创业大赛</strong><div class="entry-data">铜奖</div></div></div>
@@ -274,24 +277,24 @@
       </div>
     </section>
     <section id="experience">
-      <h2 class="section-title">实习与学生工作</h2>
+      <h2 class="section-title">实习与学生工作<span lang="en" aria-hidden="true">Experience</span></h2>
       <div class="entries">
           <div class="entry"><div class="entry-label">2025.07 – 2025.11</div><div><strong>京东物流 · JDY 供应链规划</strong><div class="entry-data">北京京东世纪贸易有限公司<ul><li>基于“天策”平台分析供应链成本和配送时效，评估供应链降本方案。</li><li>参与一线岗位轮岗，完成仓储作业流程设计，优化功能分区与设备布局。</li></ul></div></div></div>
           <div class="entry"><div class="entry-label">2024.06 – 2025.06</div><div><strong>学院学生会 · 执行主席</strong><div class="entry-data">武汉理工大学交通与物流工程学院<ul><li>主办“挑战杯”院级选拔赛，承办国家级 A 类竞赛省赛。</li><li>统筹跨年晚会等大型活动，服务学院 8000+ 师生。</li></ul></div></div></div>
       </div>
     </section>
     <section id="certifications">
-      <h2 class="section-title">无人机专业资质</h2>
+      <h2 class="section-title">无人机专业资质<span lang="en" aria-hidden="true">UAV Certifications</span></h2>
       <div class="entries">
-          <div class="entry"><div class="entry-label">2024.04</div><div><strong>CAAC 轻型民用无人驾驶航空器安全操控理论培训合格证明</strong><div class="entry-data">中国民用航空局</div></div></div>
-          <div class="entry"><div class="entry-label">2024.04</div><div><strong>AOPA 民用无人机驾驶员合格证</strong><div class="entry-data">中国航空器拥有者及驾驶员协会</div></div></div>
-          <div class="entry"><div class="entry-label">有效期至 2028.03</div><div><strong>DJI 农用无人机系统操作手合格证</strong><div class="entry-data">深圳市大疆创新科技有限公司</div></div></div>
-          <div class="entry"><div class="entry-label"></div><div><strong>IICT 无人机操控工程师</strong><div class="entry-data">工信人才岗位能力评价</div></div></div>
+          <div class="entry"><div><strong>CAAC 轻型民用无人驾驶航空器安全操控理论培训合格证明</strong><div class="entry-data">中国民用航空局</div></div></div>
+          <div class="entry"><div><strong>AOPA 民用无人机驾驶员合格证</strong><div class="entry-data">中国航空器拥有者及驾驶员协会</div></div></div>
+          <div class="entry"><div><strong>DJI 农用无人机系统操作手合格证</strong><div class="entry-data">深圳市大疆创新科技有限公司</div></div></div>
+          <div class="entry"><div><strong>IICT 无人机操控工程师</strong><div class="entry-data">工信人才岗位能力评价</div></div></div>
       </div>
     </section>
 
     <section id="contact">
-      <h2 class="section-title">联系方式</h2>
+      <h2 class="section-title">联系方式<span lang="en" aria-hidden="true">Contact</span></h2>
       <div class="contacts">
         <div class="contact-row">
           <span>香港大学</span><a href="mailto:u3678199@connect.hku.hk">u3678199@connect.hku.hk</a>
