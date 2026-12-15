@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -18 496 400" fill="none">
+  <defs>
+    <path id="contour" d="M114-87C159-6 201 33 129 69S41 144-41 124-206 73-152-6-97-78-38-118 86-137 114-87Z"/>
+    <g id="point" stroke="#14837c" stroke-width="1.2"><circle r="8" fill="#fff" stroke-opacity=".4"/><circle r="3.5" fill="#14837c"/></g>
+  </defs>
+  <g transform="translate(240 182) rotate(-16)" stroke="#63ac9f" stroke-opacity=".32" stroke-width=".9">
+    <use href="#contour" transform="rotate(-17) scale(0.930)"/>
+    <use href="#contour" transform="rotate(-15) scale(0.961)"/>
+    <use href="#contour" transform="rotate(-13) scale(0.992)"/>
+    <use href="#contour" transform="rotate(-11) scale(1.023)"/>
+    <use href="#contour" transform="rotate(-9) scale(1.054)"/>
+    <use href="#contour" transform="rotate(-7) scale(1.085)"/>
+    <use href="#contour" transform="rotate(-5) scale(1.116)"/>
+    <use href="#contour" transform="rotate(-3) scale(1.147)"/>
+    <use href="#contour" transform="rotate(-1) scale(1.178)"/>
+    <use href="#contour" transform="rotate(1) scale(1.209)"/>
+    <use href="#contour" transform="rotate(3) scale(1.240)"/>
+    <use href="#contour" transform="rotate(5) scale(1.271)"/>
+    <use href="#contour" transform="rotate(7) scale(1.302)"/>
+    <use href="#contour" transform="rotate(9) scale(1.333)"/>
+    <use href="#contour" transform="rotate(11) scale(1.364)"/>
+  </g>
+  <path d="M79 215Q149-12 349 69T255 332" stroke="#309081" opacity=".7" stroke-dasharray="3 5"/>
+  <use href="#point" x="79" y="215"/><use href="#point" x="349" y="69"/>
+</svg>
