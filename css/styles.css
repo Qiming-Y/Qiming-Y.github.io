@@ -226,6 +226,15 @@ h1 span:lang(en) { font-size: .53em; letter-spacing: -.025em; }
 .paper cite { color: #284966; font: italic 17px/1.5 Georgia, "Times New Roman", serif; }
 .author-role { display: inline-block; font-size: 14px; white-space: nowrap; }
 .author-role::before { content: "·"; margin-inline: 10px; color: var(--accent); }
+.quartile-note { margin-top: 11px; font-size: 14px; color: var(--muted); }
+.journal-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.journal-line .author-role::before { margin-inline: 0 10px; }
+.journal-rank {
+  display: inline-block; white-space: nowrap; padding: 1px 7px; border-radius: 3px;
+  color: #234c69; background: #edf3f7; font-size: 13px; font-weight: 600; line-height: 1.5;
+}
+[data-status="review"] .journal-rank { color: #44596a; background: #f0f3f5; }
+.journal-rank span { font-weight: 400; }
 .resources { gap: 21px; margin-top: 9px; font-size: 14px; font-weight: 600; }
 .resources a { gap: 4px; }
 
